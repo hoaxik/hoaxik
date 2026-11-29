@@ -1,23 +1,48 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is HoaXik
-==============================================================================================================================
+<div align="center">
 
-* 🖥️  See my portfolio at [hoaxik.eu](https://hoaxik.eu)
+# Hi, I'm HoaX <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="32" alt="waving hand" />
 
-### Languages
-<p align="left">
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=900&color=EC4899&center=true&vCenter=true&width=520&lines=Full-stack+developer+from+Czech+Republic;Web+apps+%E2%80%A2+iOS+apps+%E2%80%A2+AI+automation;Discord+bots+%26+FiveM+resources)](https://bitcore.dev)
+
+[![Website](https://img.shields.io/badge/bitcore.dev-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bitcore.dev)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/hoaxik)
+
+</div>
+
+---
+
+### 👨‍💻 About me
+
+- 🌍 Based in the **Czech Republic**
+- 🏗️ I build **web apps, iOS apps and AI automations** at [**BitCore**](https://bitcore.dev)
+- 🤖 On the side: **Discord bots** and **FiveM** resources for roleplay servers
+- ⚡ Favourite stack: **TypeScript + Next.js + Tailwind + PostgreSQL**
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js" /><br/>
+  <img src="https://skillicons.dev/icons?i=swift,lua,html,css,postgres,mysql,mongodb&theme=dark" alt="Swift, Lua, HTML, CSS, PostgreSQL, MySQL, MongoDB" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vercel,figma,discord&theme=dark" alt="Git, GitHub, Linux, Vercel, Figma, Discord" />
 </p>
 
-### Skills
-<p align="left">
- <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
+### 📌 Open-source projects
+
+| Project | What it is |
+| :--- | :--- |
+| [**ts-bot-template**](https://github.com/hoaxik/ts-bot-template) | Minimal Discord bot starter in TypeScript (discord.js v14) |
+| [**hoax_pdcount**](https://github.com/hoaxik/hoax_pdcount) | FiveM resource (ESX/QB) that checks the police count for robberies |
+
+### 📊 Languages
+
+<p align="center">
+  <a href="https://github.com/hoaxik?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoaxik&layout=compact&langs_count=8&title_color=ec4899&text_color=e2e8f0&bg_color=0f172a&hide_border=true&card_width=360" alt="Top languages" />
+  </a>
 </p>
 
+<div align="center">
 
-### Socials
+<sub>Got a project in mind? Reach out at <a href="https://bitcore.dev">bitcore.dev</a>.</sub>
 
-<p align="left"> <a href="https://discord.com/users/hoaxik" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/hoaxik" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a></p>
-
-### Statistics
-
-<a href="https://github.com/hoaxik" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoaxik&langs_count=10&title_color=3382ed&text_color=ffffff&icon_color=ec4899&bg_color=0f172a&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+</div>
